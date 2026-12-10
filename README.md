@@ -2,44 +2,53 @@
 
 # AI-Assisted Security Research Lab
 
-![Application Security](https://img.shields.io/badge/Application-Security-087F8C) ![Artificial Intelligence](https://img.shields.io/badge/Artificial-Intelligence-2563EB) ![Security Research](https://img.shields.io/badge/Security-Research-146257) ![Documentation](https://img.shields.io/badge/Focus-Documentation-475569)
+![OpenCode](https://img.shields.io/badge/AI_assistant-OpenCode-246B91) ![Burp Suite](https://img.shields.io/badge/Web_security-Burp_Suite-EE7B27) ![MCP](https://img.shields.io/badge/Integration-Model_Context_Protocol-087F8C) ![HTTP](https://img.shields.io/badge/Analysis-HTTP-146257)
 
 ## Overview
 
-A personal learning lab exploring how AI can support human-led application security analysis. The repository documents an environment and working principles for reviewing web traffic, assessing evidence and recording lessons from authorized security research.
+This personal learning lab explores AI-assisted application security analysis through a human-led workflow. It brings together web traffic review, AI-supported analysis and evidence-based documentation in an authorized research setting.
 
-This is a collection of setup and learning notes, not a standalone security product or an autonomous vulnerability discovery system. It does not present verified vulnerability findings or performance measurements.
+The project includes environment setup notes, a documented approach to reviewing HTTP traffic, prompting principles and lessons learned. Its focus is the practical relationship between security tooling, AI assistance and human judgment.
 
-## Learning objectives
+## Project objectives
 
-- Understand the role of HTTP traffic and application context in security analysis.
-- Explore AI-assisted organization and interpretation of existing observations.
-- Apply human judgment to hypotheses, evidence, impact and limitations.
-- Develop clear scope, data-handling and responsible documentation practices.
+- Understand application behavior through HTTP requests, responses and session context.
+- Explore how AI can organize captured traffic and help frame security questions.
+- Develop a workflow grounded in scope, evidence and careful documentation.
+- Strengthen human review of AI-generated observations and conclusions.
 
-## Concepts and tools
+## Technologies and references
 
-The notes describe OpenCode as an AI assistant, Burp Suite as a web traffic analysis tool, and a Burp MCP integration connecting the two. They also discuss Claude-BugHunter as a methodology reference and PayloadsAllTheThings as a security reference. These are third-party tools and resources; they are not included in this repository.
+| Component | Role in the lab |
+| --- | --- |
+| **OpenCode** | AI assistant for working with security analysis context. |
+| **Burp Suite** | Web proxy and HTTP history for understanding application traffic. |
+| **Model Context Protocol (MCP)** | Integration layer explored to connect OpenCode with Burp Suite. |
+| **Claude-BugHunter** | External reference for security methodology and structured reasoning. |
+| **PayloadsAllTheThings** | External application security reference consulted for learning. |
 
-## Role of AI
+The project documents a lab setup and methodology; the third-party tools and references are separate projects.
 
-AI supports the organization and interpretation of information for a human reviewer. Its suggestions are hypotheses, not verified findings. A person remains responsible for scope, decisions, evidence assessment and any conclusions. Instructions alone do not guarantee that an AI tool or integration will enforce the intended restrictions.
+## Role of artificial intelligence
 
-## Project documentation
+AI helps structure traffic observations, summarize context and formulate hypotheses for review. The researcher defines the scope, evaluates evidence and makes the final judgment. AI-generated suggestions require verification, and prompt instructions alone do not guarantee that a tool will enforce the intended boundaries.
 
-The repository contains notes on the lab environment, workflow design, prompting principles and lessons learned. The material describes an exploratory setup; it does not establish that the integration has been independently reproduced in every environment.
+## Key learnings
+
+- Application context and normal behavior are essential to interpreting security observations.
+- A suspicious signal is a starting point for analysis, not proof of impact.
+- Clear scope, privacy boundaries and stopping conditions support responsible work.
+- Useful documentation separates observed evidence, hypotheses and conclusions.
+
+## Repository structure
 
 ```text
 README.md                  Project overview
 assets/banner.svg          Project banner
-Setup/                     Environment and reference notes
-notes/                     Workflow, prompting and learning notes
+Setup/                     Lab configuration and external reference notes
+notes/                     Workflow, prompting principles and lessons learned
 ```
 
-## Key takeaways
+## Ethical use
 
-Evidence and context matter more than confident-sounding AI output. Scope, privacy and human review should guide the analysis, while observations and confirmed conclusions should remain clearly distinguished.
-
-## Ethical and responsible use
-
-Use security tools only on systems you own or are explicitly authorized to assess, within the relevant scope and rules. Protect credentials, personal information and third-party data, and follow applicable disclosure policies when reporting confirmed issues.
+Use security tools only on systems you own or are explicitly authorized to assess, within the agreed scope. Protect credentials, personal information and third-party data, and follow applicable disclosure policies. This learning project does not claim verified findings or benchmark results.
