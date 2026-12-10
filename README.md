@@ -4,11 +4,23 @@
 
 ![OpenCode](https://img.shields.io/badge/AI_assistant-OpenCode-246B91) ![Burp Suite](https://img.shields.io/badge/Web_security-Burp_Suite-EE7B27) ![MCP](https://img.shields.io/badge/Integration-Model_Context_Protocol-087F8C) ![HTTP](https://img.shields.io/badge/Analysis-HTTP-146257)
 
+[Overview](#overview) · [Project work](#project-work) · [Technologies](#technologies-and-references) · [Key learnings](#key-learnings)
+
 ## Overview
 
 This personal learning lab explores AI-assisted application security analysis through a human-led workflow. It brings together web traffic review, AI-supported analysis and evidence-based documentation in an authorized research setting.
 
-The project includes environment setup notes, a documented approach to reviewing HTTP traffic, prompting principles and lessons learned. Its focus is the practical relationship between security tooling, AI assistance and human judgment.
+## Project work
+
+The lab brings three areas of application security learning together:
+
+| Area | Documented work |
+| --- | --- |
+| Environment | Setup notes for an AI assistant, a web proxy and their MCP integration. |
+| Analysis | A human-led approach to organizing HTTP traffic and assessing observations. |
+| Documentation | Prompting principles, evidence considerations and lessons learned. |
+
+These deliverables document the learning process; they do not measure detection performance.
 
 ## Project objectives
 
@@ -39,6 +51,10 @@ AI helps structure traffic observations, summarize context and formulate hypothe
 - A suspicious signal is a starting point for analysis, not proof of impact.
 - Clear scope, privacy boundaries and stopping conditions support responsible work.
 - Useful documentation separates observed evidence, hypotheses and conclusions.
+
+## Explore the project
+
+Start with the lab configuration and reference notes in `Setup/`, then explore workflow design, prompting principles and lessons learned in `notes/`. The repository is intended for reading and learning; it does not include a packaged application or a published benchmark.
 
 ## Repository structure
 
